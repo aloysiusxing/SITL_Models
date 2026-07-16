@@ -467,7 +467,7 @@
     </joint>
 
     <link name="motor_f">
-      <pose>-0.462542074 0 -0.014101091 0 -1.570796327 0</pose>
+      <pose>-0.462542074 0 -0.014101091 0 1.570796327 0</pose>
       <inertial>
         <mass>0.025</mass>
         <inertia>
@@ -1215,7 +1215,7 @@
       <control channel="2">
         <jointName>motor_f_joint</jointName>
         <useForce>1</useForce>
-        <multiplier>-1500</multiplier>
+        <multiplier>1500</multiplier>
         <offset>0</offset>
         <servo_min>1000</servo_min>
         <servo_max>2000</servo_max>
